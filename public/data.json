@@ -2,7 +2,7 @@
   {
     "id": "1001",
     "title": "Login Issues - Can't Access Account",
-    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still can't access it.",
+    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times.",
     "customer": "John Smith",
     "priority": "High",
     "status": "Open",

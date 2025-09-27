@@ -11,7 +11,10 @@ const Cards = ({ issue, onAddTask }) => {
   return (
     <Container>
       <div>
-        <div className="bg-white rounded-sm shadow p-5" onClick={handleClick}>
+        <div
+          className="bg-white rounded-sm shadow-sm p-5"
+          onClick={handleClick}
+        >
           <div className="flex justify-between">
             <h3 className="text-xl font-semibold">{issue.title}</h3>
             <button
