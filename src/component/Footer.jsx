@@ -47,16 +47,16 @@ const Footer = () => {
               <h4 className="text-white font-semibold mb-2">Social Links</h4>
               <ul className="space-y-1 text-sm">
                 <li>
-                  <i class="fa-brands fa-x-twitter"></i> @CS — Ticket System
+                  <i className="fa-brands fa-x-twitter"></i> @CS — Ticket System
                 </li>
                 <li>
-                  <i class="fa-brands fa-linkedin"></i> @CS — Ticket System
+                  <i className="fa-brands fa-linkedin"></i> @CS — Ticket System
                 </li>
                 <li>
-                  <i class="fa-brands fa-facebook"></i> @CS — Ticket System
+                  <i className="fa-brands fa-facebook"></i> @CS — Ticket System
                 </li>
                 <li>
-                  <i class="fa-solid fa-envelope"></i> support@cst.com
+                  <i className="fa-solid fa-envelope"></i> support@cst.com
                 </li>
               </ul>
             </div>

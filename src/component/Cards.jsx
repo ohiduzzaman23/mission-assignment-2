@@ -23,7 +23,7 @@ const Cards = ({ issue, onAddTask }) => {
                   : ""
               }`}
             >
-              <i class="fa-solid fa-circle"></i> {issue.status}
+              <i className="fa-solid fa-circle"></i> {issue.status}
             </button>
           </div>
           <p className="text-gray-600 py-2 text-left">{issue.description}</p>
@@ -44,7 +44,9 @@ const Cards = ({ issue, onAddTask }) => {
             </div>
             <div className="flex gap-2">
               <p>{issue.customer}</p>
-              <span>{issue.createdAt}</span>
+              <span>
+                <i className="fa-regular fa-calendar"></i> {issue.createdAt}
+              </span>
             </div>
           </div>
         </div>
