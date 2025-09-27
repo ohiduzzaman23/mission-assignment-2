@@ -45,7 +45,7 @@ const IssuesManagement = ({ fetchPromise }) => {
       <Container>
         <div
           id="container"
-          className="flex flex-col md:flex-row mx-4 md:mx-8 mb-10 gap-6"
+          className="flex flex-col md:flex-row mx-4 mb-10 gap-6"
         >
           <div className="w-full md:w-3/4">
             <h2 className="text-left font-bold text-2xl">Customer Tickets</h2>

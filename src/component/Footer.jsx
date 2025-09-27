@@ -12,10 +12,11 @@ const Footer = () => {
                 CS — Ticket System
               </h3>
               <p className="text-sm">
-                Lorem Ipsum is simply dummy text of the printing and typesetting
-                industry. Lorem Ipsum has been the industry's standard dummy
-                text ever since the 1500s, when an unknown printer took a galley
-                of type and scrambled it to make a type specimen book.
+                CS Ticket System is a smart solution to track and manage
+                customer issues efficiently. It helps teams respond faster,
+                monitor progress, and streamline the support process. With a
+                simple interface, everything stays organized for better customer
+                satisfaction and teamwork.
               </p>
             </div>
             <div>
@@ -60,7 +61,7 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="text-left md:text-center text-gray-500 text-sm mt-8">
+          <div className="text-left text-gray-500 text-sm mt-8">
             © 2025 CS — Ticket System.
             <br className="block md:hidden" /> All rights reserved.
           </div>
