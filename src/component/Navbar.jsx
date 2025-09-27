@@ -28,7 +28,7 @@ const Navbar = () => {
               <a href="#" className="text-gray-600">
                 Contact
               </a>
-              <button className="bg-gradient-to-tr from-[#6B35E5] to-[#9C5FF1] text-white px-4 py-2 rounded-lg hover:cursor-pointer">
+              <button className="bg-gradient-to-tr from-[#642EE3] to-[#9E61F2] text-white px-4 py-2 rounded-lg hover:cursor-pointer">
                 + New Ticket
               </button>
             </div>

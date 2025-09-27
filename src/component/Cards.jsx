@@ -39,6 +39,8 @@ const Cards = ({ issue, onAddTask }) => {
                     ? "text-[#F83044]"
                     : issue.priority == "Medium"
                     ? "text-[#FEBB0C]"
+                    : issue.priority == "Low"
+                    ? "text-[#02A53B]"
                     : ""
                 }`}
               >
