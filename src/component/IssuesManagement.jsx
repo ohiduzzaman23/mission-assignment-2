@@ -16,9 +16,6 @@ const IssuesManagement = ({ fetchPromise }) => {
     if (!taskStatus.some((task) => task.id === issue.id)) {
       setTaskStatus([...taskStatus, { id: issue.id, title: issue.title }]);
       setInProgressCount(inProgressCount + 1);
-
-      // const updatedData = data.filter((item) => item.id !== issue.id);
-      // setData(updatedData);
     }
   };
 

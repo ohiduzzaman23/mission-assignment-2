@@ -3,7 +3,7 @@ import Container from "./Container";
 
 const Navbar = () => {
   return (
-    <div className="bg-white">
+    <div className="bg-white border-b-1 border-gray-200">
       <Container>
         <div>
           <nav className="py-4 flex justify-between items-center mx-4">
@@ -32,8 +32,6 @@ const Navbar = () => {
                 + New Ticket
               </button>
             </div>
-
-            <div className="block md:hidden">{/* <MdOutlineMenu /> */}</div>
           </nav>
         </div>
       </Container>

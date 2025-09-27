@@ -61,9 +61,8 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="text-left text-gray-500 text-sm mt-8">
+          <div className=" text-center text-white text-sm mt-8">
             © 2025 CS — Ticket System.
-            <br className="block md:hidden" /> All rights reserved.
           </div>
         </Container>
       </footer>
