@@ -1,4 +1,4 @@
-1. What is JSX, and why is it used?
+##1. What is JSX, and why is it used?
    Answer:
    JSX (JavaScript XML) is a syntax extension for JavaScript that looks like HTML but is used to describe UI in React.
   
