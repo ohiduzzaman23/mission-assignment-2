@@ -7,7 +7,7 @@ Answer:
    Props: Read-only, passed from parent to child, used to give data.
    State: Mutable (can change), managed inside the component, used for dynamic data.
 
-3. What is the useState hook, and how does it work?
+#3. What is the useState hook, and how does it work?
 Answer:
    useState lets functional components have state (dynamic data).
    Returns: [stateValue, setStateFunction]
