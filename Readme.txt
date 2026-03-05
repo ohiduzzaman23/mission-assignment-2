@@ -1,7 +1,7 @@
-1. What is JSX, and why is it used?
+#1. What is JSX, and why is it used?
    Answer:
    JSX (JavaScript XML) is a syntax extension for JavaScript that looks like HTML but is used to describe UI in React.
-
+  
 2. What is the difference between State and Props?
 Answer:
    Props: Read-only, passed from parent to child, used to give data.
